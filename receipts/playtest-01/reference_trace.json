@@ -1,0 +1,639 @@
+{
+  "initial_digest": "3071b6b45832953ab4000a1df220c7740bbeb8068550b98dc7bccd287431a324",
+  "arrival": {
+    "seed": "germe-2155",
+    "policy": "adaptative",
+    "site": "ce37",
+    "cycle": 9,
+    "stock": 7,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 5,
+    "science": 2,
+    "dust": 9,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "2/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 1"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": true,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 11,
+      "spent_material": 45,
+      "spent_credit": 78,
+      "dust_created": 9,
+      "dust_removed": 0
+    },
+    "digest": "26320546040d65681d96772bc6dcbbbf6ea1eb193fa23c779bce39fe01d7fbff"
+  },
+  "final": {
+    "seed": "germe-2155",
+    "policy": "adaptative",
+    "site": "ce37",
+    "cycle": 11,
+    "stock": 9,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 5,
+    "science": 4,
+    "dust": 9,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": true,
+          "detail": "4/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 2"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C11 / C13"
+        }
+      ],
+      "safe": true,
+      "all": true
+    },
+    "outcome": "Laboratoire livré — contrat et fonctionnement démontrés.",
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 13,
+      "spent_material": 45,
+      "spent_credit": 78,
+      "dust_created": 9,
+      "dust_removed": 0
+    },
+    "digest": "3ed5d9d4629786d15fe46c32bba2cfd936281a1b7fb8517adec2feed994dc986"
+  },
+  "commands": [
+    {
+      "kind": "supply",
+      "args": {},
+      "revision": 1,
+      "cycle": 0,
+      "digest": "f267db3e446d00bc053079d04ba93a15cf55e9fe3c066fe7165b6369df749e2a"
+    },
+    {
+      "kind": "launch",
+      "args": {},
+      "revision": 2,
+      "cycle": 0,
+      "digest": "9d5c35ea0ed270b2c074ce5d2666d7478c7db602de8b0ab2ae3ddd2d80108f57"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 3,
+      "cycle": 1,
+      "digest": "4190ca2faf9479f848469dde7ba0eebe1ffef99208e0171f7735aca6fe3fdc32"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 4,
+      "cycle": 2,
+      "digest": "b2ec654f9f8687d919ba472dc7b13b76d87718172acfc772d85fe1b0aab5e50a"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 5,
+      "cycle": 3,
+      "digest": "73bab8ee4c94170832b3d2079460258afd0bbbff49141f826c262e67fca1eda4"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 6,
+      "cycle": 4,
+      "digest": "a5fd610077e1831e518c1db20a2e54529c4aa238551923f66ba765d1aa93c88f"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 7,
+      "cycle": 5,
+      "digest": "48d8da3ecec5a4f21403912d652602b43b5d686b4656e0d27aecf9166efe0322"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 8,
+      "cycle": 6,
+      "digest": "5c4d92eb81e5b7bb56c96397563d330ec93ef28ed9b23c96680be7c8772ac1a9"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 9,
+      "cycle": 7,
+      "digest": "642c9b7ea90a220e1a524cb2a4fc7db2bf545856bc15369a86173d597160ea97"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 10,
+      "cycle": 8,
+      "digest": "d1a563073b59fb15b808e8ef8c7518745146e51ba4529a36158b8fcc11521615"
+    },
+    {
+      "kind": "wait",
+      "args": {},
+      "revision": 11,
+      "cycle": 9,
+      "digest": "26320546040d65681d96772bc6dcbbbf6ea1eb193fa23c779bce39fe01d7fbff"
+    },
+    {
+      "kind": "inspect",
+      "args": {
+        "cell": "1,0,0"
+      },
+      "revision": 12,
+      "cycle": 10,
+      "digest": "cf20092c25884e8a650ff69da5b8b90baefb429aa6cedccd5747525357ea3551"
+    },
+    {
+      "kind": "inspect",
+      "args": {
+        "cell": "1,0,1"
+      },
+      "revision": 13,
+      "cycle": 11,
+      "digest": "2127a07d83bdeb070dd163223c816a63d554ef2cb8d2324d284b3dd4af432a01"
+    },
+    {
+      "kind": "deliver",
+      "args": {},
+      "revision": 14,
+      "cycle": 11,
+      "digest": "3ed5d9d4629786d15fe46c32bba2cfd936281a1b7fb8517adec2feed994dc986"
+    }
+  ],
+  "events": [
+    {
+      "id": 0,
+      "cycle": 0,
+      "kind": "contract",
+      "text": "Contrat reçu : station scientifique, deux laboratoires, quatre places et accès contrôlé."
+    },
+    {
+      "id": 1,
+      "cycle": 0,
+      "kind": "plan",
+      "text": "Plan : Centrale M001 à -1,0,0.",
+      "module": "M001"
+    },
+    {
+      "id": 2,
+      "cycle": 0,
+      "kind": "plan",
+      "text": "Plan : Habitat M002 à 0,1,0.",
+      "module": "M002"
+    },
+    {
+      "id": 3,
+      "cycle": 0,
+      "kind": "plan",
+      "text": "Plan : Laboratoire M003 à 1,0,0.",
+      "module": "M003"
+    },
+    {
+      "id": 4,
+      "cycle": 0,
+      "kind": "plan",
+      "text": "Plan : Atelier d’extraction M004 à 0,-1,0.",
+      "module": "M004"
+    },
+    {
+      "id": 5,
+      "cycle": 0,
+      "kind": "plan",
+      "text": "Plan : Laboratoire M005 à 1,0,1.",
+      "module": "M005"
+    },
+    {
+      "id": 6,
+      "cycle": 0,
+      "kind": "stock",
+      "text": "Cargaison embarquée : +5 kits de construction.",
+      "quantity": 5
+    },
+    {
+      "id": 7,
+      "cycle": 0,
+      "kind": "launch",
+      "text": "Germe expédié. Doctrine adaptative. Rapports différés."
+    },
+    {
+      "id": 8,
+      "cycle": 1,
+      "kind": "start",
+      "text": "R1 engage M001 (Centrale) : −9 kits, −14 crédits ; doctrine adaptative.",
+      "module": "M001",
+      "material": 9,
+      "credit": 14
+    },
+    {
+      "id": 9,
+      "cycle": 1,
+      "kind": "start",
+      "text": "R2 engage M002 (Habitat) : −8 kits, −12 crédits ; doctrine adaptative.",
+      "module": "M002",
+      "material": 8,
+      "credit": 12
+    },
+    {
+      "id": 10,
+      "cycle": 1,
+      "kind": "start",
+      "text": "R3 engage M003 (Laboratoire) : −11 kits, −16 crédits ; doctrine adaptative.",
+      "module": "M003",
+      "material": 11,
+      "credit": 16
+    },
+    {
+      "id": 11,
+      "cycle": 2,
+      "kind": "built",
+      "text": "R1 termine M001 : poussières 3 (adaptative).",
+      "module": "M001",
+      "parent": 8,
+      "quantity": 3
+    },
+    {
+      "id": 12,
+      "cycle": 2,
+      "kind": "built",
+      "text": "R2 termine M002 : poussières 3 (adaptative).",
+      "module": "M002",
+      "parent": 9,
+      "quantity": 3
+    },
+    {
+      "id": 13,
+      "cycle": 2,
+      "kind": "built",
+      "text": "R3 termine M003 : poussières 0 (adaptative).",
+      "module": "M003",
+      "parent": 10,
+      "quantity": 0
+    },
+    {
+      "id": 14,
+      "cycle": 2,
+      "kind": "spread",
+      "text": "Poussières : M001 → M000 par porte ouverte.",
+      "source": "-1,0,0",
+      "target": "0,0,0",
+      "quantity": 1
+    },
+    {
+      "id": 15,
+      "cycle": 2,
+      "kind": "spread",
+      "text": "Poussières : M002 → M000 par porte ouverte.",
+      "source": "0,1,0",
+      "target": "0,0,0",
+      "quantity": 1
+    },
+    {
+      "id": 16,
+      "cycle": 3,
+      "kind": "start",
+      "text": "R1 engage M004 (Atelier d’extraction) : −6 kits, −10 crédits ; doctrine adaptative.",
+      "module": "M004",
+      "material": 6,
+      "credit": 10
+    },
+    {
+      "id": 17,
+      "cycle": 3,
+      "kind": "built",
+      "text": "R1 termine M004 : poussières 3 (adaptative).",
+      "module": "M004",
+      "parent": 16,
+      "quantity": 3
+    },
+    {
+      "id": 18,
+      "cycle": 3,
+      "kind": "start",
+      "text": "R2 engage M005 (Laboratoire) : −11 kits, −16 crédits ; doctrine adaptative.",
+      "module": "M005",
+      "material": 11,
+      "credit": 16
+    },
+    {
+      "id": 19,
+      "cycle": 4,
+      "kind": "stock",
+      "text": "Atelier local : +1 kits de construction.",
+      "quantity": 1
+    },
+    {
+      "id": 20,
+      "cycle": 5,
+      "kind": "stock",
+      "text": "Atelier local : +1 kits de construction.",
+      "quantity": 1
+    },
+    {
+      "id": 21,
+      "cycle": 5,
+      "kind": "built",
+      "text": "R2 termine M005 : poussières 0 (adaptative).",
+      "module": "M005",
+      "parent": 18,
+      "quantity": 0
+    },
+    {
+      "id": 22,
+      "cycle": 6,
+      "kind": "world",
+      "text": "Bulletin extérieur : février 2155 ; indice de réserve de la Ceinture 51."
+    },
+    {
+      "id": 23,
+      "cycle": 6,
+      "kind": "stock",
+      "text": "Atelier local : +1 kits de construction.",
+      "quantity": 1
+    },
+    {
+      "id": 24,
+      "cycle": 7,
+      "kind": "stock",
+      "text": "Atelier local : +1 kits de construction.",
+      "quantity": 1
+    },
+    {
+      "id": 25,
+      "cycle": 8,
+      "kind": "stock",
+      "text": "Atelier local : +1 kits de construction.",
+      "quantity": 1
+    },
+    {
+      "id": 26,
+      "cycle": 9,
+      "kind": "stock",
+      "text": "Atelier local : +1 kits de construction.",
+      "quantity": 1
+    },
+    {
+      "id": 27,
+      "cycle": 9,
+      "kind": "arrival",
+      "text": "Mira, Ilya, Nao et Inès arrivent. Le chantier devient leur lieu de vie."
+    },
+    {
+      "id": 28,
+      "cycle": 9,
+      "kind": "life",
+      "text": "Mira Sen : Repos en habitat (M002).",
+      "person": "mira",
+      "module": "M002"
+    },
+    {
+      "id": 29,
+      "cycle": 9,
+      "kind": "life",
+      "text": "Ilya Kovac : Recherche réalisée (M003).",
+      "person": "ilya",
+      "module": "M003"
+    },
+    {
+      "id": 30,
+      "cycle": 9,
+      "kind": "life",
+      "text": "Nao Silva : Recherche réalisée (M005).",
+      "person": "nao",
+      "module": "M005"
+    },
+    {
+      "id": 31,
+      "cycle": 9,
+      "kind": "life",
+      "text": "Inès Park : Repos en habitat (M002).",
+      "person": "ines",
+      "module": "M002"
+    },
+    {
+      "id": 32,
+      "cycle": 9,
+      "kind": "inspection",
+      "text": "Mira valide localement M003 : accès, alimentation et pureté constatés."
+    },
+    {
+      "id": 33,
+      "cycle": 10,
+      "kind": "stock",
+      "text": "Atelier local : +1 kits de construction.",
+      "quantity": 1
+    },
+    {
+      "id": 34,
+      "cycle": 10,
+      "kind": "life",
+      "text": "Mira Sen : Inspection scientifique (M003).",
+      "person": "mira",
+      "module": "M003"
+    },
+    {
+      "id": 35,
+      "cycle": 10,
+      "kind": "life",
+      "text": "Ilya Kovac : Recherche réalisée (M003).",
+      "person": "ilya",
+      "module": "M003"
+    },
+    {
+      "id": 36,
+      "cycle": 10,
+      "kind": "life",
+      "text": "Nao Silva : Repos en habitat (M002).",
+      "person": "nao",
+      "module": "M002"
+    },
+    {
+      "id": 37,
+      "cycle": 10,
+      "kind": "life",
+      "text": "Inès Park : Vérification du matériel (M002).",
+      "person": "ines",
+      "module": "M002"
+    },
+    {
+      "id": 38,
+      "cycle": 10,
+      "kind": "inspection",
+      "text": "Mira valide localement M005 : accès, alimentation et pureté constatés."
+    },
+    {
+      "id": 39,
+      "cycle": 11,
+      "kind": "stock",
+      "text": "Atelier local : +1 kits de construction.",
+      "quantity": 1
+    },
+    {
+      "id": 40,
+      "cycle": 11,
+      "kind": "life",
+      "text": "Mira Sen : Inspection scientifique (M005).",
+      "person": "mira",
+      "module": "M005"
+    },
+    {
+      "id": 41,
+      "cycle": 11,
+      "kind": "life",
+      "text": "Ilya Kovac : Repos en habitat (M002).",
+      "person": "ilya",
+      "module": "M002"
+    },
+    {
+      "id": 42,
+      "cycle": 11,
+      "kind": "life",
+      "text": "Nao Silva : Recherche réalisée (M005).",
+      "person": "nao",
+      "module": "M005"
+    },
+    {
+      "id": 43,
+      "cycle": 11,
+      "kind": "life",
+      "text": "Inès Park : Vérification du matériel (M002).",
+      "person": "ines",
+      "module": "M002"
+    },
+    {
+      "id": 44,
+      "cycle": 11,
+      "kind": "end",
+      "text": "Laboratoire livré — contrat et fonctionnement démontrés.",
+      "checks": {
+        "rows": [
+          {
+            "name": "Deux laboratoires fonctionnels et propres",
+            "ok": true,
+            "detail": "2/2"
+          },
+          {
+            "name": "Au moins un laboratoire à accès contrôlé",
+            "ok": true,
+            "detail": "2"
+          },
+          {
+            "name": "Quatre couchettes propres et accessibles",
+            "ok": true,
+            "detail": "4/4"
+          },
+          {
+            "name": "Alimentation suffisante des modules raccordés",
+            "ok": true,
+            "detail": "10 / 7"
+          },
+          {
+            "name": "Recherche sur deux laboratoires",
+            "ok": true,
+            "detail": "4/4 sessions"
+          },
+          {
+            "name": "Inspection locale des deux laboratoires",
+            "ok": true,
+            "detail": "2/2"
+          },
+          {
+            "name": "Équipe encore en état de travailler",
+            "ok": true,
+            "detail": "fatigue maximale 2"
+          },
+          {
+            "name": "Délai contractuel",
+            "ok": true,
+            "detail": "C11 / C13"
+          }
+        ],
+        "safe": true,
+        "all": true
+      }
+    }
+  ]
+}
