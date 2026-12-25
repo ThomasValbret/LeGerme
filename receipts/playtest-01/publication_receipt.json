@@ -1,0 +1,28 @@
+{
+  "schema": "germe-publication-v1",
+  "date": "2026-12-25",
+  "qualification": "PLAYTEST_01_EXECUTABLE_LOCAL_HUMAN_NOT_TESTED",
+  "original_archive_sha256": "ae05407bef5d5d1c8b8735674e010ef874ec07910eb7b00aa6991d13a890fc34",
+  "original_receipt_sha256": "a1865aa703d6812c9724e5e4e74c741e50aabcc743ee25a3e114e8858c55be7f",
+  "base_commit": "d0dd0906a044aa87400119c047ef20dfe2fbf202",
+  "archive_commit": "3e0479c3e07ba2a81ed653dca54ad4d7b1c8c41f",
+  "archive_tree": "efc5ba36b76b2b0677bd9f8001612199c4fe2cbe",
+  "local_git_tree": "efc5ba36b76b2b0677bd9f8001612199c4fe2cbe",
+  "remote_git_tree": "efc5ba36b76b2b0677bd9f8001612199c4fe2cbe",
+  "verified_original_files": 19,
+  "verified_receipt_manifest_files": 18,
+  "zip_crc": "PASS",
+  "exact_restore": true,
+  "original_campaign_and_tests": "KEEP_NOT_RERUN",
+  "new_test_execution": false,
+  "python_311_runtime": "NOT_RUN",
+  "human_playtest": "NOT_RUN",
+  "source_vaisseau_commit": "2a2eb22f1e1cbd2ed021fb3d4a33b010e0857abd",
+  "limits": [
+    "Direct clone blocked by DNS in execution environment; original full source snapshot matched remotely by Git tree and blob hashes.",
+    "Temporary unreferenced transport commits not used as game source or branch history.",
+    "Original 21 passing tests and nine policy/seed comparisons preserved, not repeated. Browser direct localhost blocked in original run; HTTP and offline browser DOM tested separately.",
+    "No modification to Vaisseau or nimGen_pyGen."
+  ],
+  "branch": "lh-germes-playtest-01"
+}
