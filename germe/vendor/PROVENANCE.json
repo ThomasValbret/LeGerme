@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/ThomasValbret/Le-vaisseau",
+  "source_commit": "2a2eb22f1e1cbd2ed021fb3d4a33b010e0857abd",
+  "source_tree": "a27fa68529cc162dd029427952dea9ee7bfafb5b",
+  "scope": "Extracts of actual source, not a port of the entire Vaisseau game. Game-specific adapter and rules in germe/game.py.",
+  "files": [
+    {"path": "systeme.py", "source": "societe/systeme.py", "source_blob": "5f53f1191f84d2ec7806c6f9b6f74498264613e6", "extract_blob": "945494af06b2c7b7cbea46094a0f1de7545f6dca", "selection": "Prefix before def lieu: Corps, system generation and cache; excludes Python 3.12 f-string."},
+    {"path": "histoire.py", "source": "chantier/histoire.py", "source_blob": "eb3047c330b68826f09253ff5efdb96fae6548a0", "extract_blob": "7f8702bd7ce03a4cb991f70dd97bc8d6a51f694a", "selection": "Prefix before the Raconter section: new world, history and monthly faction evolution."},
+    {"path": "spatial.py", "source": "chantier/spatial3d.py", "source_blob": "ac5e83b37676e505f5a9ce83d7ac8c7896f616f5", "extract_blob": "6c85c7372ca8df02854f92a7a9f5586c19f03578", "selection": "Imports/vectors and Surface, Cellule, Plan3D constructor, libre, chemin and appui_naturel; no flight dynamics."}
+  ]
+}

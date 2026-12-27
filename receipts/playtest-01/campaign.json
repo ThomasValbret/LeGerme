@@ -1,0 +1,632 @@
+[
+  {
+    "seed": "germe-2155",
+    "policy": "rapide",
+    "site": "ce37",
+    "cycle": 9,
+    "stock": 9,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 0,
+    "all_built_cycle": 5,
+    "science": 0,
+    "dust": 30,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": false,
+          "detail": "0"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": false,
+          "detail": "0/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "0/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 2"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": false,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 11,
+      "spent_material": 43,
+      "spent_credit": 78,
+      "dust_created": 30,
+      "dust_removed": 0
+    },
+    "digest": "1d747d5cc2fbf55c7a27df53dfec8555d7d8590a1030a31bbf9c3b0bc4634e32"
+  },
+  {
+    "seed": "germe-2155",
+    "policy": "prudente",
+    "site": "ce37",
+    "cycle": 9,
+    "stock": 7,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 9,
+    "science": 2,
+    "dust": 0,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "2/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 1"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": true,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 9,
+      "spent_material": 43,
+      "spent_credit": 78,
+      "dust_created": 0,
+      "dust_removed": 0
+    },
+    "digest": "f1bc13c5492a4fd6776ee465eb331aef5505e377ed36b07d0305db31982171f0"
+  },
+  {
+    "seed": "germe-2155",
+    "policy": "adaptative",
+    "site": "ce37",
+    "cycle": 9,
+    "stock": 7,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 5,
+    "science": 2,
+    "dust": 9,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "2/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 1"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": true,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 11,
+      "spent_material": 45,
+      "spent_credit": 78,
+      "dust_created": 9,
+      "dust_removed": 0
+    },
+    "digest": "3651c348cfd419f98d80a482a2d9695c0eb4cde591cb6d32a87840c0e894fc16"
+  },
+  {
+    "seed": "nacre-9",
+    "policy": "rapide",
+    "site": "ce7",
+    "cycle": 9,
+    "stock": 9,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 0,
+    "all_built_cycle": 5,
+    "science": 0,
+    "dust": 35,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": false,
+          "detail": "0"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": false,
+          "detail": "0/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "0/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 2"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": false,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 11,
+      "spent_material": 43,
+      "spent_credit": 78,
+      "dust_created": 35,
+      "dust_removed": 0
+    },
+    "digest": "784393804b3c248102860a44245a134140e53e9f5f947ae0920943ec8cde4bee"
+  },
+  {
+    "seed": "nacre-9",
+    "policy": "prudente",
+    "site": "ce7",
+    "cycle": 9,
+    "stock": 7,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 9,
+    "science": 2,
+    "dust": 5,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "2/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 1"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": true,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 9,
+      "spent_material": 43,
+      "spent_credit": 78,
+      "dust_created": 5,
+      "dust_removed": 0
+    },
+    "digest": "0b8c13f2905860e42d51ec5f5e7c572b86352fda817246f0edd03c64f8349663"
+  },
+  {
+    "seed": "nacre-9",
+    "policy": "adaptative",
+    "site": "ce7",
+    "cycle": 9,
+    "stock": 7,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 5,
+    "science": 2,
+    "dust": 14,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "2/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 1"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": true,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 11,
+      "spent_material": 45,
+      "spent_credit": 78,
+      "dust_created": 14,
+      "dust_removed": 0
+    },
+    "digest": "c341b7ee79effedad40d54cb32cbdd4c24065368dc0ee100e2f1b2b6a21fddf4"
+  },
+  {
+    "seed": "lune-17",
+    "policy": "rapide",
+    "site": "ce1",
+    "cycle": 9,
+    "stock": 9,
+    "credits": 19,
+    "modules_built": 6,
+    "clean_labs": 0,
+    "all_built_cycle": 5,
+    "science": 0,
+    "dust": 30,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": false,
+          "detail": "0"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": false,
+          "detail": "0/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "0/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 2"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": false,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 11,
+      "spent_material": 43,
+      "spent_credit": 81,
+      "dust_created": 30,
+      "dust_removed": 0
+    },
+    "digest": "4174e5dcb9404354bd5cb64217d8b3601eaea0b8b4e411c1594d6023c669f329"
+  },
+  {
+    "seed": "lune-17",
+    "policy": "prudente",
+    "site": "ce1",
+    "cycle": 9,
+    "stock": 7,
+    "credits": 19,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 9,
+    "science": 2,
+    "dust": 0,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "2/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 1"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": true,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 9,
+      "spent_material": 43,
+      "spent_credit": 81,
+      "dust_created": 0,
+      "dust_removed": 0
+    },
+    "digest": "c033d05ad7482e27f274af2dc75bb5741e5d812e5bc12a38b8c12ea975de902b"
+  },
+  {
+    "seed": "lune-17",
+    "policy": "adaptative",
+    "site": "ce1",
+    "cycle": 9,
+    "stock": 7,
+    "credits": 19,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 5,
+    "science": 2,
+    "dust": 9,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": false,
+          "detail": "2/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": false,
+          "detail": "0/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 1"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C9 / C13"
+        }
+      ],
+      "safe": true,
+      "all": false
+    },
+    "outcome": null,
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 11,
+      "spent_material": 45,
+      "spent_credit": 81,
+      "dust_created": 9,
+      "dust_removed": 0
+    },
+    "digest": "163890c2a74f56e2b55673f5e9154c2ffefc3b45f339e93c9fb604d9a4c67484"
+  }
+]

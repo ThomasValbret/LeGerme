@@ -1,0 +1,26 @@
+test_bad_command_atomic (test_game.GameTests.test_bad_command_atomic) ... ok
+test_closed_access (test_game.GameTests.test_closed_access) ... ok
+test_conditional_is_explicit (test_game.GameTests.test_conditional_is_explicit) ... ok
+test_design_estimate (test_game.GameTests.test_design_estimate) ... ok
+test_dust_conservation_and_sas (test_game.GameTests.test_dust_conservation_and_sas) ... ok
+test_expanded_geometry (test_game.GameTests.test_expanded_geometry) ... ok
+test_extension_lock (test_game.GameTests.test_extension_lock) ... ok
+test_ledger (test_game.GameTests.test_ledger) ... ok
+test_legacy_sources (test_game.GameTests.test_legacy_sources) ... ok
+test_mount_is_not_decorative (test_game.GameTests.test_mount_is_not_decorative) ... ok
+test_obsolete_command_and_report (test_game.GameTests.test_obsolete_command_and_report) ... ok
+test_report_and_view_passive (test_game.GameTests.test_report_and_view_passive) ... ok
+test_research_not_just_construction (test_game.GameTests.test_research_not_just_construction) ... ok
+test_restricted_vertical (test_game.GameTests.test_restricted_vertical) ... ok
+test_save_resume_and_stale (test_game.GameTests.test_save_resume_and_stale) ... ok
+test_seed_and_replay (test_game.GameTests.test_seed_and_replay) ... ok
+test_site_changes_resource (test_game.GameTests.test_site_changes_resource) ... ok
+test_supply_delay (test_game.GameTests.test_supply_delay) ... ok
+test_support_refusal (test_game.GameTests.test_support_refusal) ... ok
+test_world_ticks (test_game.GameTests.test_world_ticks) ... ok
+test_http_full_mission_and_resume (test_http.HTTPGameTest.test_http_full_mission_and_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.782s
+
+OK

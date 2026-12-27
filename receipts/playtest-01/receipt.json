@@ -1,0 +1,282 @@
+{
+  "schema": 1,
+  "qualification": "PLAYTEST_01_EXECUTABLE_LOCAL_HUMAN_NOT_TESTED",
+  "scope": "GAME_CONVENTIONS_NOT_EMPIRICAL",
+  "base_commit": "d0dd0906a044aa87400119c047ef20dfe2fbf202",
+  "source_vaisseau_commit": "2a2eb22f1e1cbd2ed021fb3d4a33b010e0857abd",
+  "python_runtime": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python_311_syntax": "PASS",
+  "python_311_runtime": "NOT_RUN",
+  "tests": {
+    "unittest": "PASS",
+    "count": 21,
+    "http_full_mission_restart": "PASS",
+    "legacy_vaisseau_extract_blobs": "PASS",
+    "browser_direct_local_navigation": "BLOCKED_BY_ADMINISTRATOR",
+    "chromium_dom_offline_real_store": "PASS",
+    "human": "NOT_RUN"
+  },
+  "reference": {
+    "seed": "germe-2155",
+    "policy": "adaptative",
+    "site": "ce37",
+    "cycle": 11,
+    "stock": 9,
+    "credits": 22,
+    "modules_built": 6,
+    "clean_labs": 2,
+    "all_built_cycle": 5,
+    "science": 4,
+    "dust": 9,
+    "audit": {
+      "rows": [
+        {
+          "name": "Deux laboratoires fonctionnels et propres",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Au moins un laboratoire à accès contrôlé",
+          "ok": true,
+          "detail": "2"
+        },
+        {
+          "name": "Quatre couchettes propres et accessibles",
+          "ok": true,
+          "detail": "4/4"
+        },
+        {
+          "name": "Alimentation suffisante des modules raccordés",
+          "ok": true,
+          "detail": "10 / 7"
+        },
+        {
+          "name": "Recherche sur deux laboratoires",
+          "ok": true,
+          "detail": "4/4 sessions"
+        },
+        {
+          "name": "Inspection locale des deux laboratoires",
+          "ok": true,
+          "detail": "2/2"
+        },
+        {
+          "name": "Équipe encore en état de travailler",
+          "ok": true,
+          "detail": "fatigue maximale 2"
+        },
+        {
+          "name": "Délai contractuel",
+          "ok": true,
+          "detail": "C11 / C13"
+        }
+      ],
+      "safe": true,
+      "all": true
+    },
+    "outcome": "Laboratoire livré — contrat et fonctionnement démontrés.",
+    "ledger": {
+      "initial_material": 41,
+      "initial_credit": 100,
+      "received": 13,
+      "spent_material": 45,
+      "spent_credit": 78,
+      "dust_created": 9,
+      "dust_removed": 0
+    },
+    "digest": "3ed5d9d4629786d15fe46c32bba2cfd936281a1b7fb8517adec2feed994dc986"
+  },
+  "campaign": [
+    {
+      "seed": "germe-2155",
+      "policy": "rapide",
+      "all_built_cycle": 5,
+      "clean_labs": 0,
+      "science": 0,
+      "dust": 30,
+      "stock": 9,
+      "credits": 22
+    },
+    {
+      "seed": "germe-2155",
+      "policy": "prudente",
+      "all_built_cycle": 9,
+      "clean_labs": 2,
+      "science": 2,
+      "dust": 0,
+      "stock": 7,
+      "credits": 22
+    },
+    {
+      "seed": "germe-2155",
+      "policy": "adaptative",
+      "all_built_cycle": 5,
+      "clean_labs": 2,
+      "science": 2,
+      "dust": 9,
+      "stock": 7,
+      "credits": 22
+    },
+    {
+      "seed": "nacre-9",
+      "policy": "rapide",
+      "all_built_cycle": 5,
+      "clean_labs": 0,
+      "science": 0,
+      "dust": 35,
+      "stock": 9,
+      "credits": 22
+    },
+    {
+      "seed": "nacre-9",
+      "policy": "prudente",
+      "all_built_cycle": 9,
+      "clean_labs": 2,
+      "science": 2,
+      "dust": 5,
+      "stock": 7,
+      "credits": 22
+    },
+    {
+      "seed": "nacre-9",
+      "policy": "adaptative",
+      "all_built_cycle": 5,
+      "clean_labs": 2,
+      "science": 2,
+      "dust": 14,
+      "stock": 7,
+      "credits": 22
+    },
+    {
+      "seed": "lune-17",
+      "policy": "rapide",
+      "all_built_cycle": 5,
+      "clean_labs": 0,
+      "science": 0,
+      "dust": 30,
+      "stock": 9,
+      "credits": 19
+    },
+    {
+      "seed": "lune-17",
+      "policy": "prudente",
+      "all_built_cycle": 9,
+      "clean_labs": 2,
+      "science": 2,
+      "dust": 0,
+      "stock": 7,
+      "credits": 19
+    },
+    {
+      "seed": "lune-17",
+      "policy": "adaptative",
+      "all_built_cycle": 5,
+      "clean_labs": 2,
+      "science": 2,
+      "dust": 9,
+      "stock": 7,
+      "credits": 19
+    }
+  ],
+  "limits": [
+    "No full flight or gravitation dynamics; support/anchorage rule only.",
+    "No complete social world or calibration; named crew model deliberately narrow.",
+    "No claim of fun, retention or real-time duration.",
+    "No 3.11 interpreter in execution environment.",
+    "Chromium direct localhost navigation blocked; offline DOM tested separately from live HTTP.",
+    "Initial default blueprint makes cautious policy strong; fast needs cleanup before research. Not balanced."
+  ],
+  "manifest": {
+    ".gitignore": {
+      "bytes": 75,
+      "sha256": "d7b4b46565c94ce9ac10b64c21909439f409f2120a7515b0d01e5822ecaf5b6b",
+      "git_blob": "beb58b9b15a73a6e2ea4f5ebc0acf9df0c9a7919"
+    },
+    "README.md": {
+      "bytes": 2817,
+      "sha256": "784c0d1e804493cf69901c419c823f06fcb72d9b250b82df99532eb3b2a3351d",
+      "git_blob": "c825d9b53a8e96642f74eedaf17030b54c96a350"
+    },
+    "germe/__init__.py": {
+      "bytes": 78,
+      "sha256": "792bda7f8d1d20356bf0db65d72da2cb85d05fdc832e0b4f915199d71b14c4ee",
+      "git_blob": "2e1324d1a1985583e86a82bc7502c5673a0042d7"
+    },
+    "germe/__main__.py": {
+      "bytes": 4801,
+      "sha256": "13b651e9e374bce840c9c59643e03518f084e4491e00ff03d4dd6da85fd055a8",
+      "git_blob": "110a396b66ed897fac9604d1130471ed6b9c5b6c"
+    },
+    "germe/game.py": {
+      "bytes": 31689,
+      "sha256": "7f13fe055bf06e1804b0ca91190cf8a43d5d22e25505b04d65588599645f62fa",
+      "git_blob": "b3fe1f0e3ea04c9607c7a43624780dc81bcfcb7c"
+    },
+    "germe/play.html": {
+      "bytes": 26456,
+      "sha256": "f341766487558a10a59080c1f1af9959ce224f7b271f63b65d4e59b64b59bd99",
+      "git_blob": "84b0c5c6437d9668949842f836f9f76ee4ddcaf4"
+    },
+    "germe/playtest.py": {
+      "bytes": 2524,
+      "sha256": "cccb0377adc2962f77a1f36391f10a1b14669024f03f51e090653d7ea3ad07ee",
+      "git_blob": "24f3324a270f09e0e082abab42dfc41496948575"
+    },
+    "germe/vendor/PROVENANCE.json": {
+      "bytes": 1218,
+      "sha256": "e5b936d2aa61e33189140e717f90ae6baa1e69b0138959590330edbdc138e7a0",
+      "git_blob": "93ad0e0169deeda0b9b4b11605fdfdd0ab4110d7"
+    },
+    "germe/vendor/histoire.py": {
+      "bytes": 11269,
+      "sha256": "597bd3c58f9edc2b9b360508709c2953d4e5955bd1f79a5d62a5fdbfb1bc6be0",
+      "git_blob": "7f8702bd7ce03a4cb991f70dd97bc8d6a51f694a"
+    },
+    "germe/vendor/spatial.py": {
+      "bytes": 3052,
+      "sha256": "de2bd76184ba6e9a157258d5a78b2fc7faa9d32fcaeb7955af5dda826e87ca53",
+      "git_blob": "6c85c7372ca8df02854f92a7a9f5586c19f03578"
+    },
+    "germe/vendor/systeme.py": {
+      "bytes": 10038,
+      "sha256": "3837c319404fafd818532a0ec93051a4a6ddf5e45c15d954ed36a86660ddfa11",
+      "git_blob": "945494af06b2c7b7cbea46094a0f1de7545f6dca"
+    },
+    "tests/browser_offline.py": {
+      "bytes": 3203,
+      "sha256": "bb58ef3593e9ce1778c185d16f6d7f05c6c75ea09de2e5d64c2f12c0f7704f5c",
+      "git_blob": "541237717da3b4002ee55621321afd320fc46716"
+    },
+    "tests/test_game.py": {
+      "bytes": 7351,
+      "sha256": "7ae7a6ecdbcb8ef9832e4f5d5feb6cadbc19143a3eb6c4d46d2e2fd1b9fa24d8",
+      "git_blob": "c1092b868ac028ac4b2db3062356f90a65e6d251"
+    },
+    "tests/test_http.py": {
+      "bytes": 2476,
+      "sha256": "647da0fec4a0d96aeb88311106d473ad9b4de718acd706fcd19744655c917104",
+      "git_blob": "bf39d524917bb8446ae2871d675d52a7f71b0530"
+    },
+    "receipts/playtest-01/campaign.json": {
+      "bytes": 15170,
+      "sha256": "5a518922457ae3bd45f12ae445ec3d2c1eb0b1aaaa8151c60b2ed84c43165035",
+      "git_blob": "620b2826d3a37ade3b9a8661bb899b1a0d18674d"
+    },
+    "receipts/playtest-01/campaign.log": {
+      "bytes": 360,
+      "sha256": "32bb415189d96c425666f7e2b20b30d17c79c22f8be56dc8d9ad11ddf6092a82",
+      "git_blob": "6da1b340246404e19fcbed7e35841b6b90191ecc"
+    },
+    "receipts/playtest-01/reference_trace.json": {
+      "bytes": 15184,
+      "sha256": "d9e4c4e90105ac57d6f07c992977147b78e6f92bc1ca5f7ae88f70805ce3fccc",
+      "git_blob": "6ea55abbce4be3ee2df60b52809dfeaaa5bc748e"
+    },
+    "receipts/playtest-01/tests.log": {
+      "bytes": 1743,
+      "sha256": "4bb16a5d6daad62d07b29c22a8cc0229cde53e5f4ecefa4cd7784c56ff4e4a8f",
+      "git_blob": "ebec6153bcf27b7a44e849ebb0b6af1d58255435"
+    }
+  }
+}
